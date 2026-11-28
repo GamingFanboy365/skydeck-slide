@@ -54,4 +54,4 @@ python3 tools/play.py build/skydeck.gbc --frames 20000 --input "150-152:start" -
 
 ## License
 
-Public domain, under CC0 1.0 Universal. See [`../LICENSE`](../LICENSE). The only part of the built ROM that is not ours is the 48-byte Nintendo logo `rgbfix -v` writes into the cartridge header (`0x104`–`0x133`), which the boot ROM requires; it is not covered by the dedication.
+Public domain, under CC0 1.0 Universal. See [`../LICENSE`](../LICENSE). Everything here is CC0, including the release ROM, except for 48 bytes in the ROM's header: the Nintendo logo that every Game Boy cartridge must contain to boot. The build tool adds it automatically; it isn't part of our source and isn't ours to dedicate.
