@@ -33,6 +33,11 @@ the Nintendo logo that `rgbfix -v` writes into the ROM header at build time
 (required to boot); it never lives in our source and is excluded from the
 dedication in the README.
 
+## Workflow
+
+Push changes straight to `main`; no pull requests. Force-push only when
+history really has to change, and always with `--force-with-lease`.
+
 ## Layout
 
 - `gbc/src/` — the game in SM83 assembly (RGBDS).
