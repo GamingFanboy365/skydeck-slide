@@ -28,7 +28,10 @@ title is SKYDECKSLIDE.
 The whole project is dedicated to the public domain under CC0 1.0 Universal
 (`LICENSE`). Only add work that can be released that way: our own original
 work, or material that is already CC0 or public domain. Nothing under other
-licences, however permissive, without asking first.
+licences, however permissive, without asking first. The one foreign piece is
+the Nintendo logo that `rgbfix -v` writes into the ROM header at build time
+(required to boot); it never lives in our source and is excluded from the
+dedication in the README.
 
 ## Layout
 

@@ -53,3 +53,5 @@ The game lives in `gbc/`: the assembly source in `gbc/src/`, and the tools that 
 ## License
 
 Skydeck Slide is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). That covers everything in this repository: the game's code, artwork, characters, music, sound, text, tools and the release ROM. To the extent possible under law, the authors have waived all copyright and related or neighbouring rights to this work. You may copy, modify, distribute and perform it, even commercially, without asking permission. It is provided without any warranty.
+
+One exception sits outside our work: the 48-byte Nintendo logo that the build tool (`rgbfix`) writes into the cartridge header of the built ROM, at bytes `0x104`–`0x133`. The console's boot ROM checks those bytes and will not start a cartridge without them, so every Game Boy game carries them. They are not in our source, are not ours to give away, and are not covered by the dedication.
