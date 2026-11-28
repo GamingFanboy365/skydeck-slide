@@ -49,3 +49,7 @@ That draws all the graphics, compiles the music, assembles the game into `gbc/bu
 ## In this repository
 
 The game lives in `gbc/`: the assembly source in `gbc/src/`, and the tools that draw every graphic and compile every tune in `gbc/tools/`. `tools/check_clean.py` is a pre-commit guard that keeps ROMs of other games, binaries and anything taken from other games out of the repository. `CLAUDE.md` sets out the project's rules.
+
+## License
+
+Skydeck Slide is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). That covers everything in this repository: the game's code, artwork, characters, music, sound, text, tools and the release ROM. To the extent possible under law, the authors have waived all copyright and related or neighbouring rights to this work. You may copy, modify, distribute and perform it, even commercially, without asking permission. It is provided without any warranty.

@@ -51,3 +51,7 @@ python3 tools/play.py build/skydeck.gbc --frames 20000 --input "150-152:start" -
 ## Source layout
 
 `src/main.asm` holds boot, interrupts, screen loading, text, input, maths and sound effects. `src/game.asm` holds the game states (title, How to Play, glossary, splash card, match), physics, the opponent and sprite drawing. `src/music.asm` is the music driver.
+
+## License
+
+Public domain, under CC0 1.0 Universal. See [`../LICENSE`](../LICENSE).

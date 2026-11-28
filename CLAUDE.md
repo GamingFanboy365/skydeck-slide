@@ -23,6 +23,13 @@ The one ROM the repository may contain is our own release build, at exactly
 `check_clean.py` allow that single path, and only when the cartridge header
 title is SKYDECKSLIDE.
 
+## License
+
+The whole project is dedicated to the public domain under CC0 1.0 Universal
+(`LICENSE`). Only add work that can be released that way: our own original
+work, or material that is already CC0 or public domain. Nothing under other
+licences, however permissive, without asking first.
+
 ## Layout
 
 - `gbc/src/` — the game in SM83 assembly (RGBDS).
@@ -30,3 +37,4 @@ title is SKYDECKSLIDE.
 - `gbc/release/` — the committed release ROM.
 - `gbc/build/` — generated output (git-ignored).
 - `tools/check_clean.py` — the pre-commit guard.
+- `LICENSE` — CC0 1.0 Universal.
